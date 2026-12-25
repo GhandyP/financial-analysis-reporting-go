@@ -1,0 +1,551 @@
+{
+  "periods": [
+    "2023",
+    "2024"
+  ],
+  "metrics": [
+    {
+      "id": "current_ratio",
+      "name": "Current ratio",
+      "category": "liquidity",
+      "period": "2023",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 2,
+      "formula": "current_assets / current_liabilities",
+      "inputs": [
+        "current_assets",
+        "current_liabilities"
+      ],
+      "sources": [
+        "src-bs-2023"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "quick_ratio",
+      "name": "Quick ratio",
+      "category": "liquidity",
+      "period": "2023",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 1.6,
+      "formula": "(current_assets - inventory) / current_liabilities",
+      "inputs": [
+        "current_assets",
+        "inventory",
+        "current_liabilities"
+      ],
+      "sources": [
+        "src-bs-2023"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cash_ratio",
+      "name": "Cash ratio",
+      "category": "liquidity",
+      "period": "2023",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 0.6,
+      "formula": "cash_and_equivalents / current_liabilities",
+      "inputs": [
+        "cash_and_equivalents",
+        "current_liabilities"
+      ],
+      "sources": [
+        "src-bs-2023"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "debt_to_equity",
+      "name": "Debt-to-equity",
+      "category": "leverage",
+      "period": "2023",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 0.5714,
+      "formula": "total_debt / total_equity",
+      "inputs": [
+        "total_debt",
+        "total_equity"
+      ],
+      "sources": [
+        "src-bs-2023"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "debt_to_assets",
+      "name": "Debt-to-assets",
+      "category": "leverage",
+      "period": "2023",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 0.3333,
+      "formula": "total_debt / total_assets",
+      "inputs": [
+        "total_debt",
+        "total_assets"
+      ],
+      "sources": [
+        "src-bs-2023"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "gross_margin",
+      "name": "Gross margin",
+      "category": "profitability",
+      "period": "2023",
+      "currency": "USD",
+      "unit": "percent",
+      "value": 40,
+      "formula": "(revenue - cost_of_goods_sold) / revenue",
+      "inputs": [
+        "revenue",
+        "cost_of_goods_sold"
+      ],
+      "sources": [
+        "src-is-2023"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "operating_margin",
+      "name": "Operating margin",
+      "category": "profitability",
+      "period": "2023",
+      "currency": "USD",
+      "unit": "percent",
+      "value": 20,
+      "formula": "operating_income / revenue",
+      "inputs": [
+        "operating_income",
+        "revenue"
+      ],
+      "sources": [
+        "src-is-2023"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "net_margin",
+      "name": "Net margin",
+      "category": "profitability",
+      "period": "2023",
+      "currency": "USD",
+      "unit": "percent",
+      "value": 12,
+      "formula": "net_income / revenue",
+      "inputs": [
+        "net_income",
+        "revenue"
+      ],
+      "sources": [
+        "src-is-2023"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "roa",
+      "name": "Return on assets",
+      "category": "profitability",
+      "period": "2023",
+      "currency": "USD",
+      "unit": "percent",
+      "value": 10,
+      "formula": "net_income / total_assets",
+      "inputs": [
+        "net_income",
+        "total_assets"
+      ],
+      "sources": [
+        "src-is-2023",
+        "src-bs-2023"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "roe",
+      "name": "Return on equity",
+      "category": "profitability",
+      "period": "2023",
+      "currency": "USD",
+      "unit": "percent",
+      "value": 17.14,
+      "formula": "net_income / total_equity",
+      "inputs": [
+        "net_income",
+        "total_equity"
+      ],
+      "sources": [
+        "src-is-2023",
+        "src-bs-2023"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "asset_turnover",
+      "name": "Asset turnover",
+      "category": "efficiency",
+      "period": "2023",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 0.8333,
+      "formula": "revenue / total_assets",
+      "inputs": [
+        "revenue",
+        "total_assets"
+      ],
+      "sources": [
+        "src-is-2023",
+        "src-bs-2023"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "current_ratio",
+      "name": "Current ratio",
+      "category": "liquidity",
+      "period": "2024",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 2,
+      "formula": "current_assets / current_liabilities",
+      "inputs": [
+        "current_assets",
+        "current_liabilities"
+      ],
+      "sources": [
+        "src-bs-2024"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "quick_ratio",
+      "name": "Quick ratio",
+      "category": "liquidity",
+      "period": "2024",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 1.6,
+      "formula": "(current_assets - inventory) / current_liabilities",
+      "inputs": [
+        "current_assets",
+        "inventory",
+        "current_liabilities"
+      ],
+      "sources": [
+        "src-bs-2024"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cash_ratio",
+      "name": "Cash ratio",
+      "category": "liquidity",
+      "period": "2024",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 0.6667,
+      "formula": "cash_and_equivalents / current_liabilities",
+      "inputs": [
+        "cash_and_equivalents",
+        "current_liabilities"
+      ],
+      "sources": [
+        "src-bs-2024"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "debt_to_equity",
+      "name": "Debt-to-equity",
+      "category": "leverage",
+      "period": "2024",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 0.4941,
+      "formula": "total_debt / total_equity",
+      "inputs": [
+        "total_debt",
+        "total_equity"
+      ],
+      "sources": [
+        "src-bs-2024"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "debt_to_assets",
+      "name": "Debt-to-assets",
+      "category": "leverage",
+      "period": "2024",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 0.3,
+      "formula": "total_debt / total_assets",
+      "inputs": [
+        "total_debt",
+        "total_assets"
+      ],
+      "sources": [
+        "src-bs-2024"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "gross_margin",
+      "name": "Gross margin",
+      "category": "profitability",
+      "period": "2024",
+      "currency": "USD",
+      "unit": "percent",
+      "value": 41.67,
+      "formula": "(revenue - cost_of_goods_sold) / revenue",
+      "inputs": [
+        "revenue",
+        "cost_of_goods_sold"
+      ],
+      "sources": [
+        "src-is-2024"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "operating_margin",
+      "name": "Operating margin",
+      "category": "profitability",
+      "period": "2024",
+      "currency": "USD",
+      "unit": "percent",
+      "value": 21.67,
+      "formula": "operating_income / revenue",
+      "inputs": [
+        "operating_income",
+        "revenue"
+      ],
+      "sources": [
+        "src-is-2024"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "net_margin",
+      "name": "Net margin",
+      "category": "profitability",
+      "period": "2024",
+      "currency": "USD",
+      "unit": "percent",
+      "value": 14.17,
+      "formula": "net_income / revenue",
+      "inputs": [
+        "net_income",
+        "revenue"
+      ],
+      "sources": [
+        "src-is-2024"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "roa",
+      "name": "Return on assets",
+      "category": "profitability",
+      "period": "2024",
+      "currency": "USD",
+      "unit": "percent",
+      "value": 12.14,
+      "formula": "net_income / total_assets",
+      "inputs": [
+        "net_income",
+        "total_assets"
+      ],
+      "sources": [
+        "src-is-2024",
+        "src-bs-2024"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "roe",
+      "name": "Return on equity",
+      "category": "profitability",
+      "period": "2024",
+      "currency": "USD",
+      "unit": "percent",
+      "value": 20,
+      "formula": "net_income / total_equity",
+      "inputs": [
+        "net_income",
+        "total_equity"
+      ],
+      "sources": [
+        "src-is-2024",
+        "src-bs-2024"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "asset_turnover",
+      "name": "Asset turnover",
+      "category": "efficiency",
+      "period": "2024",
+      "currency": "USD",
+      "unit": "ratio",
+      "value": 0.8571,
+      "formula": "revenue / total_assets",
+      "inputs": [
+        "revenue",
+        "total_assets"
+      ],
+      "sources": [
+        "src-is-2024",
+        "src-bs-2024"
+      ],
+      "status": "ok"
+    }
+  ],
+  "trends": [
+    {
+      "metricId": "current_ratio",
+      "fromPeriod": "2023",
+      "toPeriod": "2024",
+      "fromValue": 2,
+      "toValue": 2,
+      "change": 0,
+      "changePct": 0,
+      "direction": "flat"
+    },
+    {
+      "metricId": "quick_ratio",
+      "fromPeriod": "2023",
+      "toPeriod": "2024",
+      "fromValue": 1.6,
+      "toValue": 1.6,
+      "change": 0,
+      "changePct": 0,
+      "direction": "flat"
+    },
+    {
+      "metricId": "cash_ratio",
+      "fromPeriod": "2023",
+      "toPeriod": "2024",
+      "fromValue": 0.6,
+      "toValue": 0.6667,
+      "change": 0.0667,
+      "changePct": 11.12,
+      "direction": "up"
+    },
+    {
+      "metricId": "debt_to_equity",
+      "fromPeriod": "2023",
+      "toPeriod": "2024",
+      "fromValue": 0.5714,
+      "toValue": 0.4941,
+      "change": -0.0773,
+      "changePct": -13.53,
+      "direction": "down"
+    },
+    {
+      "metricId": "debt_to_assets",
+      "fromPeriod": "2023",
+      "toPeriod": "2024",
+      "fromValue": 0.3333,
+      "toValue": 0.3,
+      "change": -0.0333,
+      "changePct": -9.99,
+      "direction": "down"
+    },
+    {
+      "metricId": "gross_margin",
+      "fromPeriod": "2023",
+      "toPeriod": "2024",
+      "fromValue": 40,
+      "toValue": 41.67,
+      "change": 1.67,
+      "changePct": 4.18,
+      "direction": "up"
+    },
+    {
+      "metricId": "operating_margin",
+      "fromPeriod": "2023",
+      "toPeriod": "2024",
+      "fromValue": 20,
+      "toValue": 21.67,
+      "change": 1.67,
+      "changePct": 8.35,
+      "direction": "up"
+    },
+    {
+      "metricId": "net_margin",
+      "fromPeriod": "2023",
+      "toPeriod": "2024",
+      "fromValue": 12,
+      "toValue": 14.17,
+      "change": 2.17,
+      "changePct": 18.08,
+      "direction": "up"
+    },
+    {
+      "metricId": "roa",
+      "fromPeriod": "2023",
+      "toPeriod": "2024",
+      "fromValue": 10,
+      "toValue": 12.14,
+      "change": 2.14,
+      "changePct": 21.4,
+      "direction": "up"
+    },
+    {
+      "metricId": "roe",
+      "fromPeriod": "2023",
+      "toPeriod": "2024",
+      "fromValue": 17.14,
+      "toValue": 20,
+      "change": 2.86,
+      "changePct": 16.69,
+      "direction": "up"
+    },
+    {
+      "metricId": "asset_turnover",
+      "fromPeriod": "2023",
+      "toPeriod": "2024",
+      "fromValue": 0.8333,
+      "toValue": 0.8571,
+      "change": 0.0238,
+      "changePct": 2.86,
+      "direction": "up"
+    }
+  ],
+  "risks": [],
+  "questions": [],
+  "sources": [
+    {
+      "id": "src-bs-2023",
+      "title": "Balance sheet 2023",
+      "locator": "balance_sheet"
+    },
+    {
+      "id": "src-is-2023",
+      "title": "Income statement 2023",
+      "locator": "income_statement"
+    },
+    {
+      "id": "src-bs-2024",
+      "title": "Balance sheet 2024",
+      "locator": "balance_sheet"
+    },
+    {
+      "id": "src-is-2024",
+      "title": "Income statement 2024",
+      "locator": "income_statement"
+    }
+  ],
+  "warnings": [],
+  "reviewRequired": false,
+  "reviewReasons": []
+}

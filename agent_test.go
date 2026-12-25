@@ -118,14 +118,14 @@ func TestExplainUsesInjectedModelToolAndSchema(t *testing.T) {
 	fake := &fakeModel{name: "fake-gemini", reply: validNarrativeJSON(t, metrics)}
 
 	narrative, err := Explain(context.Background(), NarratorConfig{
-		Model:       fake,
-		ModelName:   "fake-model",
-		Snapshot:    snapshot,
-		Metrics:     metrics,
-		Trends:      trends,
-		Risks:       risks,
-		Questions:   questions,
-		Warnings:    warnings,
+		Model:     fake,
+		ModelName: "fake-model",
+		Snapshot:  snapshot,
+		Metrics:   metrics,
+		Trends:    trends,
+		Risks:     risks,
+		Questions: questions,
+		Warnings:  warnings,
 	})
 	if err != nil {
 		t.Fatalf("explain: %v", err)
