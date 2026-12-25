@@ -117,3 +117,37 @@ func TestGoldenReports(t *testing.T) {
 		}
 	}
 }
+
+func TestExamplesGolden(t *testing.T) {
+	report := buildReportForFixture(t, "examples/statements.json")
+	if report.ReviewRequired {
+		t.Fatalf("example must be a clean report without review gate: %+v", report.ReviewReasons)
+	}
+	jsonData, err := RenderJSON(report)
+	if err != nil {
+		t.Fatalf("render json: %v", err)
+	}
+	markdown := []byte(RenderMarkdown(report))
+	files := []struct {
+		path string
+		data []byte
+	}{
+		{filepath.Join("examples", "report.json"), jsonData},
+		{filepath.Join("examples", "report.md"), markdown},
+	}
+	for _, f := range files {
+		if os.Getenv("UPDATE_GOLDEN") == "1" {
+			if err := os.WriteFile(f.path, f.data, 0o644); err != nil {
+				t.Fatalf("write example golden %s: %v", f.path, err)
+			}
+			continue
+		}
+		want, err := os.ReadFile(f.path)
+		if err != nil {
+			t.Fatalf("read example golden %s: %v (run with UPDATE_GOLDEN=1 once)", f.path, err)
+		}
+		if !bytes.Equal(want, f.data) {
+			t.Fatalf("example golden %s drifted", f.path)
+		}
+	}
+}

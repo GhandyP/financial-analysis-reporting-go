@@ -1,0 +1,72 @@
+{
+  "periods": [
+    {
+      "period": "2023",
+      "currency": "EUR",
+      "scale": "thousands",
+      "sources": [
+        {"id": "example-bs-2023", "title": "Anonymized balance sheet 2023", "locator": "balance_sheet"},
+        {"id": "example-is-2023", "title": "Anonymized income statement 2023", "locator": "income_statement"}
+      ],
+      "statements": [
+        {
+          "kind": "balance_sheet",
+          "sourceId": "example-bs-2023",
+          "items": [
+            {"item": "current_assets", "value": 900},
+            {"item": "inventory", "value": 200},
+            {"item": "cash_and_equivalents", "value": 250},
+            {"item": "current_liabilities", "value": 450},
+            {"item": "total_assets", "value": 2400},
+            {"item": "total_debt", "value": 700},
+            {"item": "total_equity", "value": 1300}
+          ]
+        },
+        {
+          "kind": "income_statement",
+          "sourceId": "example-is-2023",
+          "items": [
+            {"item": "revenue", "value": 2000},
+            {"item": "cost_of_goods_sold", "value": 1200},
+            {"item": "operating_income", "value": 350},
+            {"item": "net_income", "value": 220}
+          ]
+        }
+      ]
+    },
+    {
+      "period": "2024",
+      "currency": "EUR",
+      "scale": "thousands",
+      "sources": [
+        {"id": "example-bs-2024", "title": "Anonymized balance sheet 2024", "locator": "balance_sheet"},
+        {"id": "example-is-2024", "title": "Anonymized income statement 2024", "locator": "income_statement"}
+      ],
+      "statements": [
+        {
+          "kind": "balance_sheet",
+          "sourceId": "example-bs-2024",
+          "items": [
+            {"item": "current_assets", "value": 1050},
+            {"item": "inventory", "value": 210},
+            {"item": "cash_and_equivalents", "value": 310},
+            {"item": "current_liabilities", "value": 480},
+            {"item": "total_assets", "value": 2700},
+            {"item": "total_debt", "value": 720},
+            {"item": "total_equity", "value": 1550}
+          ]
+        },
+        {
+          "kind": "income_statement",
+          "sourceId": "example-is-2024",
+          "items": [
+            {"item": "revenue", "value": 2300},
+            {"item": "cost_of_goods_sold", "value": 1350},
+            {"item": "operating_income", "value": 420},
+            {"item": "net_income", "value": 275}
+          ]
+        }
+      ]
+    }
+  ]
+}
