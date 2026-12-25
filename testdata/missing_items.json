@@ -1,0 +1,28 @@
+{
+  "periods": [
+    {
+      "period": "2024",
+      "currency": "USD",
+      "sources": [
+        {"id": "src-bs-2024", "locator": "balance_sheet"},
+        {"id": "src-is-2024", "locator": "income_statement"}
+      ],
+      "statements": [
+        {
+          "kind": "balance_sheet",
+          "sourceId": "src-bs-2024",
+          "items": [
+            {"item": "current_assets", "value": 600}
+          ]
+        },
+        {
+          "kind": "income_statement",
+          "sourceId": "src-is-2024",
+          "items": [
+            {"item": "revenue", "value": 1200}
+          ]
+        }
+      ]
+    }
+  ]
+}

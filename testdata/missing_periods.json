@@ -1,0 +1,72 @@
+{
+  "periods": [
+    {
+      "period": "2023",
+      "currency": "USD",
+      "scale": "thousands",
+      "sources": [
+        {"id": "src-bs-2023", "locator": "balance_sheet"},
+        {"id": "src-is-2023", "locator": "income_statement"}
+      ],
+      "statements": [
+        {
+          "kind": "balance_sheet",
+          "sourceId": "src-bs-2023",
+          "items": [
+            {"item": "current_assets", "value": 500},
+            {"item": "inventory", "value": 100},
+            {"item": "cash_and_equivalents", "value": 150},
+            {"item": "current_liabilities", "value": 250},
+            {"item": "total_assets", "value": 1200},
+            {"item": "total_debt", "value": 400},
+            {"item": "total_equity", "value": 700}
+          ]
+        },
+        {
+          "kind": "income_statement",
+          "sourceId": "src-is-2023",
+          "items": [
+            {"item": "revenue", "value": 1000},
+            {"item": "cost_of_goods_sold", "value": 600},
+            {"item": "operating_income", "value": 200},
+            {"item": "net_income", "value": 120}
+          ]
+        }
+      ]
+    },
+    {
+      "period": "2025",
+      "currency": "USD",
+      "scale": "thousands",
+      "sources": [
+        {"id": "src-bs-2025", "locator": "balance_sheet"},
+        {"id": "src-is-2025", "locator": "income_statement"}
+      ],
+      "statements": [
+        {
+          "kind": "balance_sheet",
+          "sourceId": "src-bs-2025",
+          "items": [
+            {"item": "current_assets", "value": 650},
+            {"item": "inventory", "value": 130},
+            {"item": "cash_and_equivalents", "value": 220},
+            {"item": "current_liabilities", "value": 310},
+            {"item": "total_assets", "value": 1500},
+            {"item": "total_debt", "value": 430},
+            {"item": "total_equity", "value": 900}
+          ]
+        },
+        {
+          "kind": "income_statement",
+          "sourceId": "src-is-2025",
+          "items": [
+            {"item": "revenue", "value": 1300},
+            {"item": "cost_of_goods_sold", "value": 760},
+            {"item": "operating_income", "value": 280},
+            {"item": "net_income", "value": 185}
+          ]
+        }
+      ]
+    }
+  ]
+}
