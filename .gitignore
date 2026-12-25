@@ -1,0 +1,17 @@
+# Go build artifacts
+*.exe
+*.test
+*.out
+/bin/
+/financial-analysis-reporting-go
+coverage*.txt
+# Local environment files (never commit secrets)
+.env
+.env.*
+# Editor
+.idea/
+.vscode/
+.DS_Store
+
+# Local tooling cache
+.atl/
