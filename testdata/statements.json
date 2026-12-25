@@ -1,0 +1,72 @@
+{
+  "periods": [
+    {
+      "period": "2023",
+      "currency": "USD",
+      "scale": "thousands",
+      "sources": [
+        {"id": "src-bs-2023", "title": "Balance sheet 2023", "locator": "balance_sheet"},
+        {"id": "src-is-2023", "title": "Income statement 2023", "locator": "income_statement"}
+      ],
+      "statements": [
+        {
+          "kind": "balance_sheet",
+          "sourceId": "src-bs-2023",
+          "items": [
+            {"item": "current_assets", "value": 500},
+            {"item": "inventory", "value": 100},
+            {"item": "cash_and_equivalents", "value": 150},
+            {"item": "current_liabilities", "value": 250},
+            {"item": "total_assets", "value": 1200},
+            {"item": "total_debt", "value": 400},
+            {"item": "total_equity", "value": 700}
+          ]
+        },
+        {
+          "kind": "income_statement",
+          "sourceId": "src-is-2023",
+          "items": [
+            {"item": "revenue", "value": 1000},
+            {"item": "cost_of_goods_sold", "value": 600},
+            {"item": "operating_income", "value": 200},
+            {"item": "net_income", "value": 120}
+          ]
+        }
+      ]
+    },
+    {
+      "period": "2024",
+      "currency": "USD",
+      "scale": "thousands",
+      "sources": [
+        {"id": "src-bs-2024", "title": "Balance sheet 2024", "locator": "balance_sheet"},
+        {"id": "src-is-2024", "title": "Income statement 2024", "locator": "income_statement"}
+      ],
+      "statements": [
+        {
+          "kind": "balance_sheet",
+          "sourceId": "src-bs-2024",
+          "items": [
+            {"item": "current_assets", "value": 600},
+            {"item": "inventory", "value": 120},
+            {"item": "cash_and_equivalents", "value": 200},
+            {"item": "current_liabilities", "value": 300},
+            {"item": "total_assets", "value": 1400},
+            {"item": "total_debt", "value": 420},
+            {"item": "total_equity", "value": 850}
+          ]
+        },
+        {
+          "kind": "income_statement",
+          "sourceId": "src-is-2024",
+          "items": [
+            {"item": "revenue", "value": 1200},
+            {"item": "cost_of_goods_sold", "value": 700},
+            {"item": "operating_income", "value": 260},
+            {"item": "net_income", "value": 170}
+          ]
+        }
+      ]
+    }
+  ]
+}
